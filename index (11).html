@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bukunmi Afolabi | Project Coordinator for Founders</title>
+<meta name="description" content="Launch your vision in 30 days. Your right-hand person to plan, coordinate your team, and execute fast.">
+<meta property="og:title" content="Launch Your Vision In 30 Days. Done Right.">
+<meta property="og:description" content="Your right-hand person to plan, coordinate your team, and execute fast.">
+<meta name="theme-color" content="#160A18">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  --magenta:#B81D93;
+  --plum:#3A0C46;
+  --amber:#F6B619;
+  --char:#160A18;
+  --cream:#FFF6DC;
+  --blush:#FDE3F2;
+  --white:#FDFBFC;
+  --orchid:#E8A8D8;
+  --r:20px;
+  --body:10pt; /* body copy size: change here to resize all body text */
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--char);color:var(--white);line-height:1.65;-webkit-font-smoothing:antialiased;padding-bottom:84px;text-align:center;font-size:var(--body)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 32px}
+section{padding:76px 0}
+h1,h2,h3{line-height:1.12;letter-spacing:-.02em}
+h2{font-size:clamp(1.7rem,6vw,2.4rem);margin-bottom:12px}
+p,li{font-size:var(--body)}
+.chip{display:inline-flex;align-items:center;gap:8px;font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:8px 16px;border-radius:999px;border:1px solid rgba(232,168,216,.35);color:var(--orchid);background:rgba(184,29,147,.12);margin-bottom:18px}
+.chip:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--amber);box-shadow:0 0 10px var(--amber)}
+.chip.light{color:var(--magenta);border-color:var(--orchid);background:#fff}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:16px 28px;border-radius:999px;font-weight:700;font-size:.95rem;text-decoration:none;border:1.5px solid transparent;transition:transform .15s,box-shadow .15s,background .15s;min-height:54px;cursor:pointer;font-family:inherit}
+.btn:active{transform:scale(.98)}
+.btn-main{background:var(--magenta);color:var(--white);box-shadow:0 8px 28px rgba(184,29,147,.45)}
+.btn-main:hover{box-shadow:0 10px 36px rgba(184,29,147,.65)}
+.btn-amber{background:var(--amber);color:var(--char)}
+.btn-ghost{border-color:rgba(232,168,216,.55);color:var(--white);background:transparent}
+.btn-ghost:hover{background:rgba(232,168,216,.12)}
+.btn-row{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:30px}
+.btn-row .btn{width:100%;max-width:340px}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:rgba(22,10,24,.85);backdrop-filter:blur(10px);border-bottom:1px solid rgba(232,168,216,.15)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;max-width:none;padding:0 18px}
+.brand{display:flex;align-items:center;gap:9px;font-weight:700;font-size:.82rem;text-align:left;line-height:1.25}
+.logo{min-width:38px;height:34px;padding:0 7px;border-radius:10px;background:linear-gradient(135deg,var(--magenta),var(--plum));display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.72rem;letter-spacing:.04em;border:1px solid rgba(232,168,216,.4);flex-shrink:0}
+.brand small{display:block;font-weight:500;color:var(--orchid);font-size:.68rem;margin-top:-2px}
+.nav .mini{font-size:.72rem;font-weight:700;color:var(--char);background:var(--amber);padding:10px 14px;border-radius:999px;text-decoration:none;white-space:nowrap;flex-shrink:0}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:56px 0 80px;background:
+  radial-gradient(600px 360px at 85% 0%,rgba(184,29,147,.45),transparent 70%),
+  radial-gradient(500px 300px at 0% 100%,rgba(58,12,70,.9),transparent 70%),
+  var(--char)}
+.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(232,168,216,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(232,168,216,.07) 1px,transparent 1px);background-size:36px 36px;-webkit-mask-image:linear-gradient(180deg,#000 30%,transparent);mask-image:linear-gradient(180deg,#000 30%,transparent)}
+.hero .wrap{position:relative;max-width:720px}
+.who{display:flex;flex-direction:column;align-items:center;gap:8px;margin-bottom:22px}
+.photo{width:96px;height:96px;border-radius:50%;background:var(--plum);border:2px solid var(--orchid);overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.3rem}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.who small{color:var(--orchid);font-size:.72rem;letter-spacing:.04em}
+.hero h1{font-size:clamp(2.2rem,9vw,3.6rem);margin-bottom:18px}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--amber),#ffd66b);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:rgba(253,251,252,.78);max-width:420px;margin:0 auto}
+
+/* dashboard mock */
+.dash{margin:44px auto 0;max-width:400px;text-align:left;background:rgba(253,251,252,.05);border:1px solid rgba(232,168,216,.3);border-radius:var(--r);padding:22px;box-shadow:0 20px 60px rgba(0,0,0,.4),0 0 0 6px rgba(184,29,147,.08)}
+.dash-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+.dots{display:flex;gap:6px}.dots i{width:9px;height:9px;border-radius:50%;background:var(--orchid);opacity:.5}.dots i:first-child{background:var(--magenta);opacity:1}
+.live{font-size:.62rem;font-weight:700;letter-spacing:.1em;color:var(--amber)}
+.dash h4{font-size:.68rem;color:var(--orchid);letter-spacing:.1em;text-transform:uppercase;margin-bottom:10px}
+.big{display:flex;align-items:baseline;gap:8px;margin-bottom:10px}
+.big b{font-size:2.4rem;color:var(--amber);line-height:1;letter-spacing:-.03em}
+.big span{color:rgba(253,251,252,.7);font-size:.8rem}
+.bar{height:10px;border-radius:99px;background:rgba(232,168,216,.18);overflow:hidden;margin-bottom:18px}
+.bar i{display:block;height:100%;width:72%;border-radius:99px;background:linear-gradient(90deg,var(--magenta),var(--amber))}
+.js .bar i{width:0;transition:width 1.4s cubic-bezier(.2,.7,.2,1) .3s}
+.js .dash.in .bar i{width:72%}
+.task{display:flex;align-items:center;gap:12px;padding:11px 12px;border-radius:12px;background:rgba(253,251,252,.05);margin-bottom:8px;font-size:.82rem;font-weight:600}
+.task .ck{width:22px;height:22px;border-radius:7px;border:1.5px solid var(--orchid);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:.7rem}
+.task.done .ck{background:var(--magenta);border-color:var(--magenta);color:#fff}
+.task.now{border:1px solid var(--amber)}
+.task.now .ck{border-color:var(--amber);color:var(--amber)}
+.task em{margin-left:auto;font-style:normal;font-size:.62rem;color:var(--orchid);font-weight:700;letter-spacing:.06em}
+
+/* shared */
+.grid{display:grid;gap:16px;margin:36px auto 0;max-width:900px}
+.ic{width:60px;height:60px;border-radius:16px;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;background:linear-gradient(135deg,var(--magenta),var(--plum))}
+.ic svg{width:30px;height:30px;stroke:var(--white);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+/* s2 */
+.s2{background:var(--white);color:var(--char)}
+.s2 h2{color:var(--plum)}
+.s2 .card{background:#fff;border:1.5px solid var(--orchid);border-radius:var(--r);padding:30px 28px}
+.s2 .card p{font-weight:600;max-width:300px;margin:0 auto}
+
+/* s3 */
+.s3{background:var(--plum)}
+.s3 .card{position:relative;background:rgba(22,10,24,.55);border:1px solid rgba(232,168,216,.3);border-radius:var(--r);padding:32px 28px;overflow:hidden}
+.s3 .no{position:absolute;right:18px;top:10px;font-size:3rem;font-weight:800;color:var(--magenta);opacity:.35;line-height:1}
+.s3 h3{font-size:1.2rem;margin-bottom:8px}
+.s3 p{color:rgba(253,251,252,.75);max-width:300px;margin:0 auto}
+
+/* s4 */
+.s4{background:var(--cream);color:var(--char)}
+.s4 h2{color:var(--plum)}
+.tstep{background:#fff;border:1.5px solid var(--orchid);border-radius:var(--r);padding:32px 28px}
+.tstep .n{width:38px;height:38px;border-radius:50%;background:var(--magenta);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 auto 14px;box-shadow:0 0 0 5px var(--blush)}
+.tstep h3{font-size:1.15rem;margin-bottom:8px;color:var(--plum)}
+.tstep p{color:#4a3a4d;max-width:300px;margin:0 auto}
+
+/* s5 */
+.s5{background:var(--blush);color:var(--char)}
+.s5 h2{color:var(--plum)}
+.col{border-radius:var(--r);padding:32px 28px;text-align:left}
+.yes{background:#fff;border:2px solid var(--magenta)}
+.no{background:rgba(255,255,255,.5);border:2px dashed var(--orchid);color:#6b5870}
+.col h3{font-size:1.15rem;margin-bottom:12px}
+.yes h3{color:var(--magenta)}
+.col ul{list-style:none;margin:0}
+.col li{position:relative;padding:9px 0 9px 32px}
+.col li:before{position:absolute;left:0;top:11px;display:flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:6px;font-size:.65rem;font-weight:800}
+.yes li:before{content:"✓";background:var(--magenta);color:#fff}
+.no li:before{content:"✕";background:#e6d3e3;color:#8a3a7a}
+
+/* s6 */
+.s6{background:var(--char)}
+.box{border-radius:var(--r);padding:34px 28px}
+.before{border:1.5px dashed rgba(232,168,216,.4);opacity:.65}
+.after{background:linear-gradient(135deg,var(--magenta),var(--plum));border:1px solid var(--orchid);box-shadow:0 14px 40px rgba(184,29,147,.35)}
+.tag{display:inline-block;font-size:.65rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;padding:5px 12px;border-radius:99px;margin-bottom:12px}
+.before .tag{background:rgba(232,168,216,.15);color:var(--orchid)}
+.after .tag{background:var(--amber);color:var(--char)}
+.box h3{font-size:1.15rem;max-width:300px;margin:0 auto}
+.arrow{font-size:2rem;font-weight:800;color:var(--amber);transform:rotate(90deg)}
+
+/* s7 + form */
+.final{background:linear-gradient(135deg,var(--magenta) 0%,var(--plum) 70%);padding:80px 0;position:relative;overflow:hidden}
+.final:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(253,251,252,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(253,251,252,.07) 1px,transparent 1px);background-size:36px 36px}
+.final .wrap{position:relative;max-width:640px}
+.final h2{font-size:clamp(1.7rem,6.5vw,2.6rem)}
+.final .lead{color:rgba(253,251,252,.85);max-width:380px;margin:0 auto}
+.form{margin:32px auto 0;background:rgba(22,10,24,.55);border:1px solid rgba(232,168,216,.35);border-radius:var(--r);padding:28px 24px;backdrop-filter:blur(8px)}
+.form label{display:block;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--orchid);margin-bottom:6px}
+.field{margin-bottom:16px}
+.form input[type=text],.form input[type=email]{width:100%;padding:15px 16px;border-radius:14px;border:1.5px solid rgba(232,168,216,.45);background:rgba(253,251,252,.07);color:var(--white);font-size:16px;font-family:inherit;text-align:center;outline:none}
+.form textarea{width:100%;min-height:110px;resize:vertical;padding:15px 16px;border-radius:14px;border:1.5px solid rgba(232,168,216,.45);background:rgba(253,251,252,.07);color:var(--white);font-size:16px;font-family:inherit;line-height:1.5;text-align:left;outline:none}
+.form textarea:focus{border-color:var(--amber);box-shadow:0 0 0 3px rgba(246,182,25,.2)}
+.form input::placeholder,.form textarea::placeholder{color:rgba(253,251,252,.4)}
+.form input:focus{border-color:var(--amber);box-shadow:0 0 0 3px rgba(246,182,25,.2)}
+.form .btn{width:100%;background:var(--amber);color:var(--char);margin-top:4px}
+.form .btn[disabled]{opacity:.6;cursor:wait}
+.hp{position:absolute;left:-9999px;opacity:0;height:0;width:0}
+.msg{margin-top:14px;font-size:.85rem;min-height:1.2em}
+.msg.ok{color:#fff;font-weight:600}
+.msg.err{color:#ffd1d1}
+.alt{margin-top:22px}
+.alt .btn{max-width:340px;width:100%}
+
+footer{background:var(--char);color:rgba(232,168,216,.75);padding:36px 32px 44px;font-size:.8rem}
+footer p{font-size:.78rem}
+.social{display:flex;justify-content:center;gap:14px;margin-bottom:16px}
+.social a{width:44px;height:44px;border-radius:50%;border:1px solid rgba(232,168,216,.4);display:flex;align-items:center;justify-content:center;color:var(--orchid);transition:background .15s,color .15s}
+.social a:hover{background:var(--magenta);color:#fff;border-color:var(--magenta)}
+.social svg{width:20px;height:20px}
+footer .wa{margin-top:14px;color:rgba(232,168,216,.6);font-weight:400}
+footer .wa a{color:inherit;text-decoration:none}
+
+/* sticky mobile bar */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;gap:10px;padding:12px 20px calc(12px + env(safe-area-inset-bottom));background:rgba(22,10,24,.92);backdrop-filter:blur(12px);border-top:1px solid rgba(232,168,216,.25)}
+.sticky a{flex:1;min-height:48px;border-radius:999px;font-weight:700;font-size:.85rem;text-decoration:none;display:flex;align-items:center;justify-content:center}
+.sticky .a{background:var(--magenta);color:#fff}
+.sticky .b{border:1.5px solid rgba(232,168,216,.55);color:var(--white)}
+
+/* aligned reveal: one direction, same timing, only on cards/blocks */
+.js .rv{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease;transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}.js .bar i{width:72%;transition:none}html{scroll-behavior:auto}}
+
+@media(min-width:760px){
+  body{padding-bottom:0}
+  .sticky{display:none}
+  .btn-row{flex-direction:row;justify-content:center}
+  .btn-row .btn{width:auto}
+  .s2 .grid{grid-template-columns:1fr 1fr}
+  .s3 .grid,.s4 .grid{grid-template-columns:repeat(3,1fr)}
+  .s5 .grid{grid-template-columns:1fr 1fr}
+  .s6 .grid{grid-template-columns:1fr 50px 1fr;align-items:center}
+  .arrow{transform:none}
+}
+</style>
+</head>
+<body>
+
+<div class="nav">
+  <div class="wrap">
+    <div class="brand"><div class="logo">TBA</div><div>Bukunmi Afolabi<small>Project Coordinator</small></div></div>
+    <a class="mini" href="#interest">Join The Interest List</a>
+  </div>
+</div>
+
+<!-- 1. HERO -->
+<header class="hero">
+  <div class="wrap">
+    <div class="who">
+      <!-- Save your photo as my-photo.jpg next to this file -->
+      <div class="photo">TBA<img src="my-photo.jpg" alt="Bukunmi Afolabi" onerror="this.style.display='none'"></div>
+      <small>Bukunmi Afolabi · Project Coordinator</small>
+    </div>
+    <h1>Launch Your Vision In 30 Days. <em>Done Right.</em></h1>
+    <p class="sub">Your right-hand person to plan, coordinate your team, and execute fast.</p>
+    <div class="btn-row">
+      <a class="btn btn-main" href="#interest">Join The Interest List</a>
+      <a class="btn btn-ghost" href="#how">See How I Work</a>
+    </div>
+
+    <div class="dash rv" aria-hidden="true">
+      <div class="dash-top"><div class="dots"><i></i><i></i><i></i></div><div class="live">● LAUNCH TRACKER</div></div>
+      <h4>Your Vision → 30-Day Launch</h4>
+      <div class="big"><b>30</b><span>days to go live</span></div>
+      <div class="bar"><i></i></div>
+      <div class="task done"><span class="ck">✓</span>Vision captured<em>DONE</em></div>
+      <div class="task done"><span class="ck">✓</span>Plan approved<em>DONE</em></div>
+      <div class="task now"><span class="ck">●</span>Team aligned + publicity<em>NOW</em></div>
+      <div class="task"><span class="ck"></span>Go live<em>DAY 30</em></div>
+    </div>
+  </div>
+</header>
+
+<!-- 2. DO YOU SEE YOURSELF HERE -->
+<section class="s2">
+  <div class="wrap">
+    <span class="chip light">Sound familiar?</span>
+    <h2>Do You See Yourself Here?</h2>
+    <div class="grid">
+      <div class="card rv">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M7 16h3M8 21h2M8.5 4a4.5 4.5 0 0 0-2.6 8.2c.4.3.6.8.6 1.3V14h4v-.5c0-.5.2-1 .6-1.3A4.5 4.5 0 0 0 8.5 4z"/><circle cx="17" cy="15" r="5"/><path d="M17 12.5V15l1.8 1.2"/></svg></div>
+        <p>You have the vision, but zero time to run it yourself.</p>
+      </div>
+      <div class="card rv" style="--d:.1s">
+        <div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4M10 13v5M14 13v5"/></svg></div>
+        <p>Your business, course, or event is still stuck in your head.</p>
+      </div>
+      <div class="card rv" style="--d:.2s">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M3 11v3l9 3V8L3 11zM12 8l6-3v12l-6-3M6 15l1 4h2l-1-3"/></svg></div>
+        <p>No time to chase media, publicity, meetings, or team follow-ups.</p>
+      </div>
+      <div class="card rv" style="--d:.3s">
+        <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></svg></div>
+        <p>You want excellence — someone to execute exactly the way you would.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. WHAT I DO FOR YOU -->
+<section class="s3">
+  <div class="wrap">
+    <span class="chip">What I do</span>
+    <h2>What I Do For You</h2>
+    <div class="grid">
+      <div class="card rv">
+        <div class="no">01</div>
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M9 3h6l1 2h3v16H5V5h3l1-2z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h3>Plan It</h3>
+        <p>Listen to your vision and map out every step for your approval.</p>
+      </div>
+      <div class="card rv" style="--d:.1s">
+        <div class="no">02</div>
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.5 6.2L3 16M3 21v-5h5"/></svg></div>
+        <h3>Coordinate It</h3>
+        <p>Gather the team, run the schedule, and handle media and publicity.</p>
+      </div>
+      <div class="card rv" style="--d:.2s">
+        <div class="no">03</div>
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M5 19c0-6 4-11 14-14 0 10-5 14-11 14M5 19l-1 2 2-1M9 15l-2-2"/><circle cx="15" cy="9" r="1.5"/></svg></div>
+        <h3>Launch It In 30 Days</h3>
+        <p>Execute with excellence until your project goes live, your way.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. HOW IT WORKS -->
+<section id="how" class="s4">
+  <div class="wrap">
+    <span class="chip light">Simple process</span>
+    <h2>How It Works</h2>
+    <div class="grid">
+      <div class="tstep rv">
+        <div class="n">1</div>
+        <h3>I Listen &amp; Get Your Vision</h3>
+        <p>You share what is in your heart; I capture your exact standard.</p>
+      </div>
+      <div class="tstep rv" style="--d:.1s">
+        <div class="n">2</div>
+        <h3>Plan + Team + Approval</h3>
+        <p>I build the roadmap, align the team, and get your approval before moving.</p>
+      </div>
+      <div class="tstep rv" style="--d:.2s">
+        <div class="n">3</div>
+        <h3>Execute &amp; Launch</h3>
+        <p>I run daily operations, publicity, and follow-ups so you launch in 30 days.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. WHO THIS IS FOR -->
+<section class="s5">
+  <div class="wrap">
+    <span class="chip light">Fit check</span>
+    <h2>Who This Is For</h2>
+    <div class="grid">
+      <div class="col yes rv">
+        <h3>This Is For You If...</h3>
+        <ul>
+          <li>You are launching a project, business, online course, event, community, etc.</li>
+          <li>You want a right-hand person to execute your vision without micro-managing.</li>
+          <li>You are ready to review plans, give approval, and launch in 30 days.</li>
+        </ul>
+      </div>
+      <div class="col no rv" style="--d:.1s">
+        <h3>This Is NOT For You If...</h3>
+        <ul>
+          <li>You want someone to guess your vision without giving clear direction.</li>
+          <li>You are looking for cheap shortcuts instead of proper execution and excellence.</li>
+          <li>You are not ready to make fast decisions when plans need your approval.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. ONE RESULT -->
+<section class="s6">
+  <div class="wrap">
+    <span class="chip">The shift</span>
+    <h2>One Result</h2>
+    <div class="grid">
+      <div class="box before rv">
+        <span class="tag">Before</span>
+        <h3>Big vision in your head. Zero time. Nothing launched.</h3>
+      </div>
+      <div class="arrow">→</div>
+      <div class="box after rv" style="--d:.15s">
+        <span class="tag">After</span>
+        <h3>Launched in 30 days, done your way — like you ran it yourself.</h3>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. FINAL CTA + INTEREST FORM -->
+<section class="final" id="interest">
+  <div class="wrap">
+    <h2>Ready To Launch Your Project In 30 Days With A Right-Hand Person?</h2>
+    <p class="lead">Join the early visionaries in the interest list and get first attention and quick response.</p>
+
+    <form class="form rv" id="interestForm" novalidate>
+      <div class="field">
+        <label for="name">Your name</label>
+        <input type="text" id="name" name="name" placeholder="e.g. Austina" autocomplete="given-name" required>
+      </div>
+      <div class="field">
+        <label for="email">Your email</label>
+        <input type="email" id="email" name="email" placeholder="you@email.com" autocomplete="email" required>
+      </div>
+      <div class="field">
+        <label for="details">Brief Project Details</label>
+        <textarea id="details" name="details" maxlength="1000" placeholder="What are you launching, and when would you like it live?"></textarea>
+      </div>
+      <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit" id="submitBtn">Join The Interest List</button>
+      <div class="msg" id="formMsg" role="status" aria-live="polite"></div>
+    </form>
+
+    <div class="alt">
+      <a class="btn btn-ghost" href="https://calendly.com/bukunmiiafolabi/30min" target="_blank" rel="noopener">Book Your Free 20-min Clarity Call</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="social">
+    <a href="https://wa.me/2347010319584" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+    <a href="https://www.instagram.com/_bukunmiafolabi?gwpx=bWh2ZWk0NHQxZXZ0" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".7" fill="currentColor"/></svg></a>
+    <a href="https://www.linkedin.com/in/bukunmi-afolabi-323aaa244?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v5M8 8v.01M12 16v-5M12 13a2.5 2.5 0 0 1 5 0v3"/></svg></a>
+  </div>
+  <p>Bukunmi Afolabi · Project Coordinator · Nigeria</p>
+  <p class="wa"><a href="https://wa.me/2347010319584" target="_blank" rel="noopener">+234 701 031 9584</a></p>
+</footer>
+
+<div class="sticky">
+  <a class="a" href="https://calendly.com/bukunmiiafolabi/30min" target="_blank" rel="noopener">Book Free Call</a>
+  <a class="b" href="#interest">Join Interest List</a>
+</div>
+
+<script>
+// Aligned reveal: cards fade up once, same direction, light stagger
+(function(){
+  var els=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})
+  },{threshold:.15});
+  els.forEach(function(e){io.observe(e)});
+})();
+
+// Interest form -> /api/subscribe (saves email + sends welcome email)
+(function(){
+  var form=document.getElementById('interestForm');
+  var btn=document.getElementById('submitBtn');
+  var msg=document.getElementById('formMsg');
+  form.addEventListener('submit',async function(e){
+    e.preventDefault();
+    var name=form.name.value.trim();
+    var email=form.email.value.trim();
+    msg.className='msg';
+    if(!name||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      msg.className='msg err';msg.textContent='Please enter your name and a valid email.';return;
+    }
+    btn.disabled=true;var old=btn.textContent;btn.textContent='Sending...';
+    try{
+      var r=await fetch('/api/subscribe',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:name,email:email,details:form.details.value.trim(),website:form.website.value})});
+      var d=await r.json().catch(function(){return {}});
+      if(r.ok&&d.ok){
+        msg.className='msg ok';msg.textContent='You are in! Check your inbox for a welcome email (also check spam).';
+        form.reset();btn.textContent='Done ✓';return;
+      }
+      throw new Error('fail');
+    }catch(err){
+      msg.className='msg err';msg.textContent='Something went wrong. Please try again in a moment.';
+      btn.disabled=false;btn.textContent=old;
+    }
+  });
+})();
+</script>
+</body>
+</html>
